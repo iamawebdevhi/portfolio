@@ -53,3 +53,15 @@ nav a:hover {
     padding-left:30px;
     padding-right:30px;
 }
+
+h2 {
+    margin-top:15vh;
+    margin-left:30vw;
+    width:40vw;
+}
+
+p {
+    margin-top:5vh;
+    margin-left:20vw;
+    width:50vw;
+}
