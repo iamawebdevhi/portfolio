@@ -11,19 +11,21 @@
 .hero h1 {
     padding-top:40vh;
 }
+
+
+
 .navbar-format {
     width:100%;
     background-color:rgba(0, 0, 0, 0.5);
 
     position:sticky;
-    top:0;
+    top:-10px;
     padding-top:10px;
 
     display:flex;
     flex-direction:row;
     justify-content:space-evenly;
 }
-
 nav a {
     color:white;
     text-decoration:none;
@@ -33,7 +35,6 @@ nav a {
     padding-left:30px;
     padding-right:30px;
 }
-
 nav a:hover {
     text-decoration:underline;
     background-color:rgba(255,255,255,0.5);
@@ -43,7 +44,6 @@ nav a:hover {
     padding-left:30px;
     padding-right:30px;
 }
-
 .selectednav {
     font-weight:bold;
     background-color:rgba(0, 0, 0);
@@ -54,14 +54,29 @@ nav a:hover {
     padding-right:30px;
 }
 
+
+
 h2 {
     margin-top:15vh;
     margin-left:30vw;
     width:40vw;
 }
-
 p {
     margin-top:5vh;
     margin-left:20vw;
     width:50vw;
+}
+.threesplit {
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+.onethird {
+    padding:20px;
+    height:100vh;
+    width:30vw;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
 }
