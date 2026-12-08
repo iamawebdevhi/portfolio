@@ -8,6 +8,9 @@
     align-items:center;
     justify-content:flex-start;
 }
+.hero h1 {
+    padding-top:40vh;
+}
 .navbar-format {
     width:100%;
     background-color:rgba(0, 0, 0, 0.5);
