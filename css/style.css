@@ -8,7 +8,17 @@
     align-items:center;
     justify-content:flex-start;
 }
-.hero h1 {
+.projectshead {
+    height:100vh;
+    background-image: url(../images/heroimage.png);
+    background-size:cover;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+}
+h1 {
     padding-top:40vh;
 }
 
@@ -67,14 +77,16 @@ p {
     width:50vw;
 }
 .threesplit {
+    height:100%;
+
     display:flex;
     flex-direction:row;
     justify-content:space-around;
 }
 .onethird {
     padding:20px;
-    height:100vh;
     width:30vw;
+    height:50vh;
 
     display:flex;
     flex-direction:column;
