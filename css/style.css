@@ -146,6 +146,15 @@ p {
 .basicsection p {
     margin-left:0;
 }
+.star-rating {
+    list-style:none;
+
+    display:flex;
+    flex-direction:row;
+}
+.star-rating li {
+    margin:0 10px;
+}
 
 
 
