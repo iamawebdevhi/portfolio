@@ -155,6 +155,9 @@ p {
 .star-rating li {
     margin:0 10px;
 }
+.ratingheader {
+    margin:0px auto;
+}
 
 
 
