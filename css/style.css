@@ -199,6 +199,16 @@ ion-icon {
 
 
 
+.check {
+    position:absolute;
+    left:-100vh;
+}
+.hamburger {
+    display:none;
+}
+
+
+
 @media (max-width:60rem) {
     
 .star-rating {
