@@ -275,8 +275,12 @@ h1 {
     position:sticky;
     top:-10px;
     padding-top:10px;
+    transform:translateX(-150%);
+    transition:0.2s;
 
-    display:none;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
 }
 .hamburger {
     display:block;
@@ -288,17 +292,27 @@ h1 {
     display:none;
 }
 
+.check:checked ~ .hamburger .nav-icon-hamburger {
+    opacity:0;
+    pointer-events:none;
+    visibility:hidden;
 }
-
-/* .navbar-format-mobile {
+.check:checked ~ .hamburger .nav-icon-close {
+    display:block;
+}
+.check:checked ~ .nav-format-mobile {
     width:100%;
     background-color:rgba(0, 0, 0, 0.5);
 
     position:sticky;
     top:-10px;
     padding-top:10px;
+    transform:translateX(0%);
+    transition:0.2s;
 
     display:flex;
     flex-direction:column;
     justify-content:space-evenly;
-} */
+}
+
+}
