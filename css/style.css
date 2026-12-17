@@ -50,7 +50,7 @@ h1:hover {
 .navbar-format {
     width:100%;
     background-color:rgba(0, 0, 0, 0.5);
-
+    
     position:sticky;
     top:-10px;
     padding-top:10px;
@@ -286,6 +286,7 @@ h1 {
     display:block;
 }
 .nav-icon-hamburger {
+    background-color:fuchsia;
     display:block;
 }
 .nav-icon-close {
@@ -298,9 +299,10 @@ h1 {
     visibility:hidden;
 }
 .check:checked ~ .hamburger .nav-icon-close {
+    background-color:fuchsia;
     display:block;
 }
-.check:checked ~ .nav-format-mobile {
+.check:checked ~ .navbar-format-mobile {
     width:100%;
     background-color:rgba(0, 0, 0, 0.5);
 
