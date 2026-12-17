@@ -276,9 +276,29 @@ h1 {
     top:-10px;
     padding-top:10px;
 
-    display:flex;
-    flex-direction:column;
-    justify-content:space-evenly;
+    display:none;
+}
+.hamburger {
+    display:block;
+}
+.nav-icon-hamburger {
+    display:block;
+}
+.nav-icon-close {
+    display:none;
 }
 
 }
+
+/* .navbar-format-mobile {
+    width:100%;
+    background-color:rgba(0, 0, 0, 0.5);
+
+    position:sticky;
+    top:-10px;
+    padding-top:10px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-evenly;
+} */
